@@ -1,4 +1,4 @@
-# joshuan - Produto Interno (2a unidade)
+# Joshuan, Evelyn e Ewerson - Produto Interno (2a unidade)
 
 Implementacoes do produto interno (dot product) com foco em localidade de cache,
 OpenMP e MPI, conforme o roteiro da disciplina.
