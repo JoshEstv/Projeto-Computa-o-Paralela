@@ -1,0 +1,24 @@
+services:
+  node1:
+    image: joshuan-mpi:local
+    build:
+      context: ..
+      dockerfile: mpi/Dockerfile
+    hostname: node1
+    networks:
+      - mpi-net
+
+  node2:
+    image: joshuan-mpi:local
+    hostname: node2
+    networks:
+      - mpi-net
+
+  node3:
+    image: joshuan-mpi:local
+    hostname: node3
+    networks:
+      - mpi-net
+
+networks:
+  mpi-net:

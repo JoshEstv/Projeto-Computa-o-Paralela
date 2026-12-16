@@ -1,0 +1,12 @@
+joshuan/dotproduct/generated/CacheProfile.class
+joshuan/dotproduct/benchmark/Summarize.class
+joshuan/dotproduct/DotProduct.class
+joshuan/dotproduct/benchmark/Summarize$Group.class
+joshuan/dotproduct/CacheAwareDotProduct.class
+joshuan/dotproduct/SequentialDotProduct.class
+joshuan/dotproduct/benchmark/Statistics$Summary.class
+joshuan/dotproduct/benchmark/BenchmarkRunner.class
+joshuan/dotproduct/benchmark/Statistics.class
+joshuan/dotproduct/OpenMpDotProduct.class
+joshuan/dotproduct/benchmark/LocalityBenchmark.class
+joshuan/dotproduct/benchmark/Measurements.class

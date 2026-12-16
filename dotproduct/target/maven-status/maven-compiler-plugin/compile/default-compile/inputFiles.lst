@@ -1,0 +1,9 @@
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/CacheAwareDotProduct.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/DotProduct.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/OpenMpDotProduct.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/SequentialDotProduct.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/benchmark/BenchmarkRunner.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/benchmark/LocalityBenchmark.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/benchmark/Measurements.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/benchmark/Statistics.java
+/home/jpedro/IdeaProjects/joshuan/dotproduct/src/main/java/joshuan/dotproduct/benchmark/Summarize.java
